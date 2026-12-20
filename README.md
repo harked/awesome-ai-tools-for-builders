@@ -66,6 +66,7 @@ This list helps you discover the best tools & resources without wasting hours se
 - [Cohere](https://cohere.com/) - Language models for classification, generation
 - [Hugging Face](https://huggingface.co/) - Huge library of ML models & datasets
 - [Replicate](https://replicate.com/) - Run open-source ML models via API
+- [SealedIn](https://sealedin.ai) - Privacy-focused AI router with no account or registration, uncensored models and abliterated routes; free MCP discovery and prepaid inference.
 - [Vercel AI SDK](https://vercel.com/ai) - Build AI-powered web apps effortlessly
 
 ---
