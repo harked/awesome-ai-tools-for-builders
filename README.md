@@ -107,6 +107,7 @@ This list helps you discover the best tools & resources without wasting hours se
 - [Pinecone](https://www.pinecone.io/) - Vector database for semantic search
 - [HumanLayer](https://www.humanlayer.dev/) - Vector database for semantic search
 - [Bizway.io](https://www.bizway.io/) - Automate & grow your business with a team of AI agents.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
