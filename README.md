@@ -75,6 +75,7 @@ This list helps you discover the best tools & resources without wasting hours se
 - [Copy.ai](https://www.copy.ai/) - Marketing copy, ads, social posts
 - [Jasper](https://www.jasper.ai/) - AI content generation for blogs & sales
 - [Lex](https://lex.page/) - AI writing tool for long-form content
+- [Sofia](https://www.sofia-post.com/en) - Draft social captions from product photos in WhatsApp
 
 ---
 
