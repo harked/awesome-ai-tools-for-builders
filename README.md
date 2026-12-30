@@ -66,6 +66,7 @@ This list helps you discover the best tools & resources without wasting hours se
 - [Cohere](https://cohere.com/) - Language models for classification, generation
 - [Hugging Face](https://huggingface.co/) - Huge library of ML models & datasets
 - [Replicate](https://replicate.com/) - Run open-source ML models via API
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with no sign-up; free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4/S4.1, and an API with tools and reasoning supported. All models trained by Seb AI Inc.
 - [Vercel AI SDK](https://vercel.com/ai) - Build AI-powered web apps effortlessly
 
 ---
