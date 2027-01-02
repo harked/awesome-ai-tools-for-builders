@@ -79,6 +79,7 @@ This list helps you discover the best tools & resources without wasting hours se
 ---
 
 ## 🎨 Images & Video
+- [GenPlenty](https://genplenty.com/) - Animate a product image for a landing page and preview the credit cost
 
 - [Midjourney](https://www.midjourney.com/) - AI-generated art & illustrations
 - [Runway](https://runwayml.com/) - Video editing & gen AI tools
